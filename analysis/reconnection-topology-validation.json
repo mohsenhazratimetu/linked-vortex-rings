@@ -1,0 +1,1034 @@
+{
+  "case": "Matched compressible barotropic Euler and Navier–Stokes tilted Hopf links",
+  "solver": {
+    "grid": 64,
+    "box_length": 6,
+    "core_sigma": 0.115,
+    "ring_tilt_degrees": 17,
+    "ring_center_offset": 0.7,
+    "cfl": 0.55,
+    "gamma": 1.4,
+    "sound_speed_ref": 2,
+    "density_amplitude": 0
+  },
+  "dynamic_shear_viscosity": {
+    "inviscid": 0,
+    "viscous": 0.055
+  },
+  "identical_initial_vorticity_sha256": "a13af12dee4f9348f7709a883cd1ad8c9079bf00ef110e38e28d98b2bcd14ed5",
+  "section_flux_measurement": {
+    "description": "Instantaneous vorticity field lines seeded at y=0 on each outer wing. The opposite-wing flux is the signed-normal seed flux carried by lines that cross y=0 on the opposite outer wing before returning.",
+    "absolute_x_minimum_for_outer_wing": 1.03,
+    "minimum_seed_normal_vorticity_fraction_of_local_wing_peak": 0.5,
+    "minimum_tracing_vorticity_fraction_of_domain_peak": 0.005,
+    "seed_spacing": 0.045,
+    "rk4_step": 0.01,
+    "fourier_grid_upsample_factor": 2,
+    "wing_order": [
+      "negative x",
+      "positive x"
+    ],
+    "data": {
+      "inviscid": [
+        {
+          "time": 0.0,
+          "opposite_wing_flux_fractions": [
+            0.0,
+            0.0
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            33,
+            30
+          ]
+        },
+        {
+          "time": 0.2,
+          "opposite_wing_flux_fractions": [
+            0.0,
+            0.0
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            39,
+            37
+          ]
+        },
+        {
+          "time": 0.4,
+          "opposite_wing_flux_fractions": [
+            0.0,
+            0.0
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            36,
+            36
+          ]
+        },
+        {
+          "time": 0.5333333333333333,
+          "opposite_wing_flux_fractions": [
+            0.0,
+            0.0
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            37,
+            37
+          ]
+        },
+        {
+          "time": 0.6,
+          "opposite_wing_flux_fractions": [
+            0.0,
+            0.0
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            35,
+            35
+          ]
+        },
+        {
+          "time": 0.6666666666666666,
+          "opposite_wing_flux_fractions": [
+            0.0,
+            0.0
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            35,
+            36
+          ]
+        },
+        {
+          "time": 0.7333333333333333,
+          "opposite_wing_flux_fractions": [
+            0.0,
+            0.0
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            35,
+            34
+          ]
+        },
+        {
+          "time": 0.8,
+          "opposite_wing_flux_fractions": [
+            0.0,
+            0.0
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            34,
+            33
+          ]
+        }
+      ],
+      "viscous": [
+        {
+          "time": 0.0,
+          "opposite_wing_flux_fractions": [
+            0.0,
+            0.0
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            33,
+            30
+          ]
+        },
+        {
+          "time": 0.2,
+          "opposite_wing_flux_fractions": [
+            0.21146718685483834,
+            0.21731602447372073
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            83,
+            85
+          ]
+        },
+        {
+          "time": 0.4000000000000001,
+          "opposite_wing_flux_fractions": [
+            0.3948848848795642,
+            0.40023817052676625
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            133,
+            134
+          ]
+        },
+        {
+          "time": 0.5333333333333333,
+          "opposite_wing_flux_fractions": [
+            0.4908008999788054,
+            0.49309990946982835
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            170,
+            170
+          ]
+        },
+        {
+          "time": 0.6,
+          "opposite_wing_flux_fractions": [
+            0.5314176736729139,
+            0.5276687910670159
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            183,
+            185
+          ]
+        },
+        {
+          "time": 0.6666666666666666,
+          "opposite_wing_flux_fractions": [
+            0.5677856155614496,
+            0.5628578696699161
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            201,
+            203
+          ]
+        },
+        {
+          "time": 0.7333333333333334,
+          "opposite_wing_flux_fractions": [
+            0.5838561052774449,
+            0.5935154021776908
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            221,
+            218
+          ]
+        },
+        {
+          "time": 0.8000000000000002,
+          "opposite_wing_flux_fractions": [
+            0.6169908038508466,
+            0.6053938997413021
+          ],
+          "returned_flux_fractions": [
+            1.0,
+            1.0
+          ],
+          "seed_counts": [
+            235,
+            235
+          ]
+        }
+      ]
+    }
+  },
+  "closed_curve_verification": {
+    "description": "Poincare fixed points of the instantaneous vorticity field. Gauss linking is measured on the closed sampled polygons.",
+    "rk4_step": 0.01,
+    "fourier_grid_upsample_factor": 2,
+    "inviscid": [
+      {
+        "index": 0,
+        "wings": [],
+        "closed_curves": [
+          {
+            "seed": [
+              -1.8385399056507046,
+              0.0,
+              7.73285900867141e-05
+            ],
+            "extent_min": [
+              -1.8385420247568782,
+              -1.0893313845805956,
+              -0.3327243519979172
+            ],
+            "extent_max": [
+              0.43792350185916584,
+              1.0892932431836413,
+              0.33286734577903326
+            ],
+            "closure_error": 1.6729946172445686e-15,
+            "min_abs_vorticity": 5.379742153961204
+          },
+          {
+            "seed": [
+              1.8385399056507046,
+              -0.0,
+              7.73285900867141e-05
+            ],
+            "extent_min": [
+              -0.4379235018591663,
+              -1.089293243183641,
+              -0.33272435199791717
+            ],
+            "extent_max": [
+              1.8385420247568762,
+              1.0893313845805959,
+              0.33286734577903354
+            ],
+            "closure_error": 3.5558639891872905e-15,
+            "min_abs_vorticity": 5.379742153961227
+          }
+        ],
+        "links": [
+          {
+            "curves": [
+              0,
+              1
+            ],
+            "gauss_link": 0.9999999999999997
+          }
+        ],
+        "time": 0.0
+      },
+      {
+        "index": 12,
+        "wings": [
+          {
+            "wing": -1,
+            "seeded_flux": 0.9612067796352068,
+            "opposite_wing_flux": 0.12577950123235698,
+            "returned_flux": 0.8985695118013226,
+            "seeds": 82
+          },
+          {
+            "wing": 1,
+            "seeded_flux": 0.9613505406967737,
+            "opposite_wing_flux": 0.10495156944955622,
+            "returned_flux": 0.91744693475992,
+            "seeds": 83
+          }
+        ],
+        "closed_curves": [
+          {
+            "seed": [
+              -0.2799420542748741,
+              0.0,
+              0.6485686248992524
+            ],
+            "extent_min": [
+              -0.28164425510082586,
+              -0.9041534893922168,
+              -0.08259333401305566
+            ],
+            "extent_max": [
+              1.711828710542646,
+              1.0336006899357226,
+              0.6883211537908036
+            ],
+            "closure_error": 3.362872918022041e-13,
+            "min_abs_vorticity": 7.79246262332989
+          },
+          {
+            "seed": [
+              -1.7089575189301929,
+              0.0,
+              0.25782651883039254
+            ],
+            "extent_min": [
+              -1.7118293312260684,
+              -1.0336139971350355,
+              -0.08257651040616208
+            ],
+            "extent_max": [
+              0.281652360134223,
+              0.9041572374349728,
+              0.6883393180396605
+            ],
+            "closure_error": 2.0358293740687926e-15,
+            "min_abs_vorticity": 7.7918957159177555
+          }
+        ],
+        "links": [
+          {
+            "curves": [
+              0,
+              1
+            ],
+            "gauss_link": 1.0
+          }
+        ],
+        "time": 0.8
+      }
+    ],
+    "viscous": [
+      {
+        "time": 0.5333333333333333,
+        "dominant_spanning_curve": {
+          "seed": [
+            0.0,
+            0.6533221144104958,
+            0.1780213828376896
+          ],
+          "extent_min": [
+            -1.3225296768011117,
+            -0.6868044385861779,
+            0.041778403493442126
+          ],
+          "extent_max": [
+            1.3225220246110228,
+            0.6868033853930451,
+            0.39132067010163446
+          ],
+          "closure_error": 5.834114152909769e-11,
+          "min_abs_vorticity": 0.89641335043555
+        },
+        "all_measured_curves": [
+          {
+            "seed": [
+              -1.7710668292863196,
+              0.0,
+              0.05461243524166002
+            ],
+            "extent_min": [
+              -1.7712319222359436,
+              -1.0328233592071063,
+              -0.2728519115335189
+            ],
+            "extent_max": [
+              0.9819649018380204,
+              1.0187981905124677,
+              0.35262079104892
+            ],
+            "closure_error": 1.7984026968900995e-11,
+            "min_abs_vorticity": 0.15700571116985068
+          },
+          {
+            "seed": [
+              1.7710668292670992,
+              0.0,
+              0.05461243526348324
+            ],
+            "extent_min": [
+              -0.9819649018570867,
+              -1.0187981904927221,
+              -0.2728519115083712
+            ],
+            "extent_max": [
+              1.7712319222168436,
+              1.032823359195243,
+              0.3526207910462928
+            ],
+            "closure_error": 5.91317804760695e-14,
+            "min_abs_vorticity": 0.1570057111737178
+          },
+          {
+            "seed": [
+              0.0,
+              0.6533221144104958,
+              0.1780213828376896
+            ],
+            "extent_min": [
+              -1.3225296768011117,
+              -0.6868044385861779,
+              0.041778403493442126
+            ],
+            "extent_max": [
+              1.3225220246110228,
+              0.6868033853930451,
+              0.39132067010163446
+            ],
+            "closure_error": 5.834114152909769e-11,
+            "min_abs_vorticity": 0.89641335043555
+          }
+        ],
+        "all_pairwise_gauss_links": [
+          {
+            "curves": [
+              0,
+              1
+            ],
+            "gauss_link": 1.0000000000000002
+          },
+          {
+            "curves": [
+              0,
+              2
+            ],
+            "gauss_link": 1.0
+          },
+          {
+            "curves": [
+              1,
+              2
+            ],
+            "gauss_link": 1.0
+          }
+        ]
+      },
+      {
+        "time": 0.6,
+        "dominant_spanning_curve": {
+          "seed": [
+            0.0,
+            -0.6642197290079469,
+            0.1922578861308694
+          ],
+          "extent_min": [
+            -1.327744757369788,
+            -0.7018824078699011,
+            0.05951095406015569
+          ],
+          "extent_max": [
+            1.327752890162829,
+            0.701883802543658,
+            0.408635087560469
+          ],
+          "closure_error": 3.16999339284649e-13,
+          "min_abs_vorticity": 0.909734535603938
+        },
+        "all_measured_curves": [
+          {
+            "seed": [
+              -1.7110968045009833,
+              0.0,
+              0.10090194255853834
+            ],
+            "extent_min": [
+              -1.7116150240928176,
+              -0.9885193876428789,
+              -0.21331456941424196
+            ],
+            "extent_max": [
+              1.0165647245260934,
+              0.9493069725458043,
+              0.3741016994817026
+            ],
+            "closure_error": 3.6734124219683216e-14,
+            "min_abs_vorticity": 0.20824602084761287
+          },
+          {
+            "seed": [
+              1.7110968045009998,
+              0.0,
+              0.10090194255852186
+            ],
+            "extent_min": [
+              -1.0165647245260738,
+              -0.9493069725458319,
+              -0.21331456941426155
+            ],
+            "extent_max": [
+              1.711615024092834,
+              0.9885193876428884,
+              0.37410169948170335
+            ],
+            "closure_error": 2.889792652136318e-14,
+            "min_abs_vorticity": 0.20824602084760113
+          },
+          {
+            "seed": [
+              0.0,
+              -0.6642197290079469,
+              0.1922578861308694
+            ],
+            "extent_min": [
+              -1.327744757369788,
+              -0.7018824078699011,
+              0.05951095406015569
+            ],
+            "extent_max": [
+              1.327752890162829,
+              0.701883802543658,
+              0.408635087560469
+            ],
+            "closure_error": 3.16999339284649e-13,
+            "min_abs_vorticity": 0.909734535603938
+          }
+        ],
+        "all_pairwise_gauss_links": [
+          {
+            "curves": [
+              0,
+              1
+            ],
+            "gauss_link": 1.0
+          },
+          {
+            "curves": [
+              0,
+              2
+            ],
+            "gauss_link": 1.0
+          },
+          {
+            "curves": [
+              1,
+              2
+            ],
+            "gauss_link": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  "interpretation": "The vortex cores initially link. The Euler cores stay linked at the checked times. Viscous core lines reroute across both wings. Weaker linked orbits coexist with the reconnected core in the viscous field.",
+  "reproduction_program": "analysis/trace_reconnection.py",
+  "reproduction_arguments_for_core_flux": "RUN --frames 0 3 6 8 9 10 11 12 --output OUTPUT --seed-step .045 --step .010 --upsample 2 --seed-floor .5 --flux-only",
+  "solver_grid_cross_check": {
+    "description": "An independent symmetry-assisted Poincare search near the outer wing, with full-orbit integration in the sampled vector field to check each root.",
+    "results_by_grid_size": {
+      "32": {
+        "inviscid": {
+          "searched_frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "outer_spanning_orbits_found": []
+        },
+        "viscous": {
+          "searched_frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "outer_spanning_orbits_found": [
+            {
+              "frame": 4,
+              "time": 0.26666666666666666,
+              "seed_xz": [
+                -1.2826005053473504,
+                0.14859633761557764
+              ],
+              "min_abs_vorticity": 0.47364,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.12623,
+              "closure_error": 4.096527388457172e-14,
+              "extent_min": [
+                -1.2839976205800063,
+                -0.6195074070533485,
+                -0.05006704181867264
+              ],
+              "extent_max": [
+                1.2840681892488348,
+                0.6195077867074208,
+                0.30232185723572796
+              ]
+            },
+            {
+              "frame": 5,
+              "time": 0.3333333333333333,
+              "seed_xz": [
+                -1.292458546035782,
+                0.17721970977186283
+              ],
+              "min_abs_vorticity": 0.65241,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.20006,
+              "closure_error": 2.6101421375066434e-13,
+              "extent_min": [
+                -1.294723174439768,
+                -0.6307340004422668,
+                -0.02399192820351301
+              ],
+              "extent_max": [
+                1.2947567156007762,
+                0.630759686263527,
+                0.3267027675368467
+              ]
+            },
+            {
+              "frame": 6,
+              "time": 0.4,
+              "seed_xz": [
+                -1.3017309513047746,
+                0.20359433876658112
+              ],
+              "min_abs_vorticity": 0.7665,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.26099,
+              "closure_error": 2.471912561608666e-14,
+              "extent_min": [
+                -1.3047881873522216,
+                -0.6500384927877898,
+                -0.0008973757535962514
+              ],
+              "extent_max": [
+                1.3047948245964571,
+                0.6500432272861838,
+                0.34934965757488523
+              ]
+            },
+            {
+              "frame": 7,
+              "time": 0.4666666666666667,
+              "seed_xz": [
+                -1.309188832286606,
+                0.2280473144473131
+              ],
+              "min_abs_vorticity": 0.83437,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.31391,
+              "closure_error": 1.5956438783387494e-15,
+              "extent_min": [
+                -1.3130381618415679,
+                -0.667721238532832,
+                0.02021245082878994
+              ],
+              "extent_max": [
+                1.3130964179244136,
+                0.6677460814778895,
+                0.3701942320890382
+              ]
+            },
+            {
+              "frame": 8,
+              "time": 0.5333333333333333,
+              "seed_xz": [
+                -1.3152256396876072,
+                0.25075986980732806
+              ],
+              "min_abs_vorticity": 0.87364,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.36154,
+              "closure_error": 5.65233285126159e-15,
+              "extent_min": [
+                -1.3199107396207588,
+                -0.684272511264291,
+                0.039726941699621564
+              ],
+              "extent_max": [
+                1.319969016003712,
+                0.6843037515336007,
+                0.3893754231148166
+              ]
+            },
+            {
+              "frame": 9,
+              "time": 0.6,
+              "seed_xz": [
+                -1.3203004408112322,
+                0.2717948315963974
+              ],
+              "min_abs_vorticity": 0.89524,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.40499,
+              "closure_error": 8.358438485664404e-15,
+              "extent_min": [
+                -1.3258287662753399,
+                -0.7000271866495452,
+                0.057781372476931186
+              ],
+              "extent_max": [
+                1.3258811518456357,
+                0.700050084328393,
+                0.40701014937482366
+              ]
+            }
+          ]
+        }
+      },
+      "64": {
+        "inviscid": {
+          "searched_frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "outer_spanning_orbits_found": []
+        },
+        "viscous": {
+          "searched_frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "outer_spanning_orbits_found": [
+            {
+              "frame": 3,
+              "time": 0.2,
+              "seed_xz": [
+                -1.2901213271890626,
+                0.11775531327527691
+              ],
+              "min_abs_vorticity": 0.53088,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.11458,
+              "closure_error": 6.465098190906615e-15,
+              "extent_min": [
+                -1.2911694300949978,
+                -0.6120771214381096,
+                -0.07112414573864073
+              ],
+              "extent_max": [
+                1.2911760445240592,
+                0.6120839019908243,
+                0.2736762593175425
+              ]
+            },
+            {
+              "frame": 4,
+              "time": 0.26666666666666666,
+              "seed_xz": [
+                -1.2944347202172515,
+                0.14991635330866535
+              ],
+              "min_abs_vorticity": 0.65926,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.16894,
+              "closure_error": 1.841289259642778e-13,
+              "extent_min": [
+                -1.2961291041387937,
+                -0.6205720453698952,
+                -0.04440431277646447
+              ],
+              "extent_max": [
+                1.2961623389726866,
+                0.6205782338724025,
+                0.3023612494024031
+              ]
+            },
+            {
+              "frame": 5,
+              "time": 0.3333333333333333,
+              "seed_xz": [
+                -1.3004110765165977,
+                0.1789826295460887
+              ],
+              "min_abs_vorticity": 0.75508,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.22374,
+              "closure_error": 1.2714144218477418e-14,
+              "extent_min": [
+                -1.3027813920567255,
+                -0.6375959483342467,
+                -0.020292861127282496
+              ],
+              "extent_max": [
+                1.302829865892625,
+                0.6376150604853338,
+                0.32830758241014385
+              ]
+            },
+            {
+              "frame": 6,
+              "time": 0.4,
+              "seed_xz": [
+                -1.3067481150685827,
+                0.20548201394522428
+              ],
+              "min_abs_vorticity": 0.82365,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.27612,
+              "closure_error": 1.7732337601467423e-14,
+              "extent_min": [
+                -1.3098728804953221,
+                -0.6547368809349059,
+                0.001967670477643758
+              ],
+              "extent_max": [
+                1.3098974894692383,
+                0.6547577202544107,
+                0.35153453113539107
+              ]
+            },
+            {
+              "frame": 7,
+              "time": 0.4666666666666667,
+              "seed_xz": [
+                -1.3126815785086252,
+                0.22982634921373943
+              ],
+              "min_abs_vorticity": 0.86911,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.32434,
+              "closure_error": 2.695889500958059e-14,
+              "extent_min": [
+                -1.3165479831302638,
+                -0.6711100280881245,
+                0.022633236801562658
+              ],
+              "extent_max": [
+                1.3165655183174065,
+                0.671104396576721,
+                0.3723945822822355
+              ]
+            },
+            {
+              "frame": 8,
+              "time": 0.5333333333333333,
+              "seed_xz": [
+                -1.317811060453428,
+                0.2522650439755054
+              ],
+              "min_abs_vorticity": 0.89645,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.36708,
+              "closure_error": 1.056302966814483e-14,
+              "extent_min": [
+                -1.3224823828558385,
+                -0.686771215994029,
+                0.041775604193077194
+              ],
+              "extent_max": [
+                1.3225028850310447,
+                0.6867980991469783,
+                0.39132715353082054
+              ]
+            },
+            {
+              "frame": 9,
+              "time": 0.6,
+              "seed_xz": [
+                -1.3222537029228298,
+                0.2730222842115427
+              ],
+              "min_abs_vorticity": 0.90975,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.40618,
+              "closure_error": 7.720840863447045e-15,
+              "extent_min": [
+                -1.3277360996253014,
+                -0.7018663344067022,
+                0.059514512294847666
+              ],
+              "extent_max": [
+                1.3277527102776565,
+                0.7018791988936338,
+                0.4086367702705214
+              ]
+            },
+            {
+              "frame": 10,
+              "time": 0.6666666666666666,
+              "seed_xz": [
+                -1.325996484015543,
+                0.29224328195343063
+              ],
+              "min_abs_vorticity": 0.91217,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.44081,
+              "closure_error": 4.379404155611337e-15,
+              "extent_min": [
+                -1.3322487019281275,
+                -0.7161795670496595,
+                0.07602396052739406
+              ],
+              "extent_max": [
+                1.3323562261287771,
+                0.7162355648653403,
+                0.4245185447467207
+              ]
+            },
+            {
+              "frame": 11,
+              "time": 0.7333333333333333,
+              "seed_xz": [
+                -1.3292085131784452,
+                0.3101028698705229
+              ],
+              "min_abs_vorticity": 0.90654,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.47183,
+              "closure_error": 6.661338147750939e-16,
+              "extent_min": [
+                -1.3362673767758204,
+                -0.7295871320763115,
+                0.0914888192262011
+              ],
+              "extent_max": [
+                1.3364128634339605,
+                0.7296679104316522,
+                0.43906244146614565
+              ]
+            },
+            {
+              "frame": 12,
+              "time": 0.8,
+              "seed_xz": [
+                -1.3344545789670639,
+                0.326099656542732
+              ],
+              "min_abs_vorticity": 0.88963,
+              "min_abs_vorticity_fraction_of_sampled_domain_peak": 0.49764,
+              "closure_error": 1.217454592664719e-15,
+              "extent_min": [
+                -1.3421891226271196,
+                -0.7432476561676755,
+                0.10474102233925654
+              ],
+              "extent_max": [
+                1.337556892974405,
+                0.7409604710475449,
+                0.45263626448718286
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}
