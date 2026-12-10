@@ -1,0 +1,7 @@
+numpy>=1.24
+scipy>=1.10
+scikit-image>=0.21
+numba>=0.59
+Pillow>=10.2
+imageio-ffmpeg>=0.4.9
+matplotlib>=3.7
