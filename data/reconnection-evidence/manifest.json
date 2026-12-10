@@ -1,0 +1,16 @@
+{
+  "opening": {
+    "time": 0.0,
+    "panels": [
+      {"file":"opening.npz","curves":["closed_0","closed_1"],"label":"Linked vortex cores"},
+      {"file":"opening.npz","curves":["closed_0","closed_1"],"label":"Linked vortex cores"}
+    ]
+  },
+  "closing": {
+    "time": 0.6,
+    "panels": [
+      {"file":"inviscid-closing.npz","curves":["closed_0","closed_1"],"label":"Cores remain linked"},
+      {"file":"viscous-closing.npz","curves":["closed_2"],"label":"Core reconnected"}
+    ]
+  }
+}
