@@ -1,0 +1,36 @@
+[
+  {
+    "run": "g64-t17-s115-euler",
+    "actual_end": 0.6,
+    "range_density": [
+      0.8229202667571754,
+      1.093722257017047
+    ],
+    "max_mach": 0.7981762175592848,
+    "max_high_modes": 0.001332194993932202,
+    "max_mass_relative_error": 6.647987826902124e-08,
+    "relative_helicity_change": -6.334421986942118e-09,
+    "relative_total_energy_change": -1.959503636017601e-07,
+    "relative_perturbation_energy_change": -8.50490218888833e-05,
+    "max_divergence_norm_relative": 6.535986874306105e-07,
+    "max_vorticity_magnitude_float32_discrepancy": 9.5367431640625e-07,
+    "initial_peak_viscous_term": 0.0
+  },
+  {
+    "run": "g64-t17-s115-m055",
+    "actual_end": 0.6,
+    "range_density": [
+      0.9166008265781928,
+      1.050582074658839
+    ],
+    "max_mach": 0.7855200183470505,
+    "max_high_modes": 0.000618733857497067,
+    "max_mass_relative_error": 1.4305286955007546e-09,
+    "relative_helicity_change": -0.4134989678595341,
+    "relative_total_energy_change": -0.0005499143442493359,
+    "relative_perturbation_energy_change": -0.4541111061309008,
+    "max_divergence_norm_relative": 6.293584176910896e-07,
+    "max_vorticity_magnitude_float32_discrepancy": 9.5367431640625e-07,
+    "initial_peak_viscous_term": 94.4232445794151
+  }
+]
