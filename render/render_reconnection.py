@@ -50,8 +50,8 @@ class Slide:
         draw = ImageDraw.Draw(self.background)
         label = (
             r"\frac{D\boldsymbol{\omega}}{Dt} = "
-            r"(\boldsymbol{\omega}\!\cdot\!\nabla)\mathbf{u}"
-            r" - \boldsymbol{\omega}(\nabla\!\cdot\!\mathbf{u})"
+            r"(\boldsymbol{\omega}\cdot\nabla)\mathbf{u}"
+            r" - \boldsymbol{\omega}(\nabla\cdot\mathbf{u})"
             r" + \frac{\nabla\rho\times\nabla p}{\rho^2}"
         )
         formula = math_image(label, self.font_size(32), INK)
@@ -63,7 +63,7 @@ class Slide:
                        45 * self.scale)
         definitions = math_image(
             r"\boldsymbol{\omega}=\nabla\times\mathbf{u}"
-            r"\qquad \mathcal{V}=\nabla\times\left(\rho^{-1}\nabla\!\cdot\!\boldsymbol{\tau}\right)"
+            r"\qquad \mathcal{V}=\nabla\times\left(\rho^{-1}\nabla\cdot\boldsymbol{\tau}\right)"
             r"\qquad p=p(\rho)\;\Rightarrow\;\nabla\rho\times\nabla p=0",
             self.font_size(19), SECONDARY,
         )
@@ -72,8 +72,8 @@ class Slide:
         draw.line((inset, 120 * self.scale, args.width - inset, 120 * self.scale), fill=RULE)
 
         panel_terms = (
-            ("Inviscid · Euler", r"\mu=0\qquad\mathcal{V}=0", SECONDARY),
-            ("Viscous · Navier–Stokes", rf"\mu={viscosity:g}\qquad\mathcal{{V}}\not\equiv0", ACCENT),
+            ("Inviscid · Euler", r"\mu=0\qquad\mathcal{V}\;\equiv\;0", SECONDARY),
+            ("Viscous · Navier–Stokes", rf"\mu={viscosity:g}\qquad\mathcal{{V}}\;≢\;0", ACCENT),
         )
         for x, (name, term, color) in zip((self.middle / 2, self.middle * 1.5), panel_terms):
             draw.text((x, 151 * self.scale), name, font=clock_font(self.font_size(27)), fill=INK, anchor="mm")
